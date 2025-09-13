@@ -12,6 +12,9 @@ import androidx.navigation.ui.NavigationUI;
 
 import com.uade.ritmofit.databinding.ActivityMainBinding;
 
+import dagger.hilt.android.HiltAndroidApp;
+
+
 public class MainActivity extends AppCompatActivity {
 
     private ActivityMainBinding binding;
