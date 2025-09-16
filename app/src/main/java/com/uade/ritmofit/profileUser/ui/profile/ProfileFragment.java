@@ -1,4 +1,4 @@
-package com.uade.ritmofit.ui.profile;
+package com.uade.ritmofit.profileUser.ui.profile;
 
 import com.uade.ritmofit.R;
 import android.os.Bundle;

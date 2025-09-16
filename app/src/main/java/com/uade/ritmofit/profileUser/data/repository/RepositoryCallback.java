@@ -1,4 +1,4 @@
-package com.uade.ritmofit.data.repository;
+package com.uade.ritmofit.profileUser.data.repository;
 
 public interface RepositoryCallback<T> {
     void onSuccess(T data);

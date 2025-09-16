@@ -1,4 +1,4 @@
-package com.uade.ritmofit.ui.dashboard;
+package com.uade.ritmofit.profileUser.ui.dashboard;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;

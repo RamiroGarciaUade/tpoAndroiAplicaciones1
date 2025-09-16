@@ -1,4 +1,4 @@
-package com.uade.ritmofit.ui.notifications;
+package com.uade.ritmofit.profileUser.ui.notifications;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;

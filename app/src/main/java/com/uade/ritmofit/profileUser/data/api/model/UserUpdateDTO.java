@@ -1,13 +1,13 @@
-package com.uade.ritmofit.data.api.model;
+package com.uade.ritmofit.profileUser.data.api.model;
 
-public class UserDTO {
+public class UserUpdateDTO {
     private String firstName;
     private String lastName;
     private String email;
 
     private String foto;
 
-    public UserDTO(String firstName, String lastName, String email , String foto) {
+    public UserUpdateDTO(String firstName, String lastName, String email , String foto) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;
